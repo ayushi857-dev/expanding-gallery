@@ -1,35 +1,94 @@
-# 🖼 Expanding Gallery
+# 🖼️ Expandify — Interactive Image Gallery
 
-A horizontal image gallery where clicking a panel smoothly expands it and reveals its title and description. On mobile it becomes a vertical accordion.
+<div align="center">
 
-![Expanding Gallery screenshot](screenshot.png)
+### Explore. Expand. Experience.
 
-## ✨ Features
-- Click a panel to expand it with a smooth flex transition
-- Vertical titles on collapsed panels
-- Description slides in on the active panel
-- Shine sweep on expansion
-- Stacks vertically on small screens
+An elegant interactive image gallery with smooth expansion animations and an engaging visual browsing experience.
 
-## 🛠 Tech Stack
-- HTML5, CSS3 (flex transitions, `writing-mode`, media queries)
-- Vanilla JavaScript (event delegation)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## 🚀 How to Run
-Open `index.html`. The images are loaded from Unsplash, so you need an internet connection to see them. If images do not load, the panels show a solid colour background.
+</div>
 
-## ✏️ Customise
-Replace the `img` URLs in the `items` array with your own images.
+---
 
-## 📂 Structure
+## ✨ Overview
+
+Expandify is a visually engaging image gallery that lets users explore images through interactive expanding panels.
+
+The project focuses on smooth CSS transitions, intuitive interactions, and a clean, responsive interface.
+
+## 🚀 Features
+
+- Interactive expanding image panels
+- Smooth transition animations
+- Clean and modern gallery layout
+- Engaging hover and click interactions
+- Responsive design
+- Lightweight Vanilla JavaScript
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Structure |
+| CSS3 | Styling and animations |
+| JavaScript | Interactive behavior |
+
+## 📸 Preview
+
+![Expandify Screenshot](screenshot.png)
+
+## ⚙️ Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/ayushi857-dev/expanding-gallery.git
 ```
-26-expanding-gallery/
+
+**2. Navigate to the project**
+
+```bash
+cd expanding-gallery
+```
+
+**3. Launch the application**
+
+Open `index.html` in your browser.
+
+## 📂 Project Structure
+
+```text
+expanding-gallery/
 ├── index.html
-├── README.md
-└── screenshot.png
+├── style.css
+├── script.js
+├── screenshot.png
+└── README.md
 ```
 
-## 🧠 What You Learn
-- Animating `flex` to create layout transitions
-- Vertical text with `writing-mode`
-- Responsive layout switch with media queries
+## 🎯 Learning Outcomes
+
+- Working with CSS transitions and animations
+- Handling DOM events using JavaScript
+- Building interactive image galleries
+- Practicing responsive frontend design
+
+## 👩‍💻 Created By
+
+**Ayushi Shukla**
+
+[![GitHub](https://img.shields.io/badge/GitHub-ayushi857--dev-181717?style=for-the-badge&logo=github)](https://github.com/ayushi857-dev)
+
+---
+
+<div align="center">
+
+**Made with ❤️ by Ayushi Shukla**
+
+⭐ If you like this project, consider giving it a star!
+
+</div>
